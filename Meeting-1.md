@@ -15,3 +15,4 @@ time zone identifier, version, summary: Kara
 classification, location, priority: Jessica
 
 Next meeting: 0309 Monday - 11:30AM, same location
+Kara Was here
